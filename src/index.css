@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains_mono.ttf") format("truetype");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --kuro-bg-base: #000000;
+  --kuro-bg-surface: #08090d;
+  --kuro-bg-card: #0e0f15;
+  --kuro-bg-elevated: #171923;
+  --kuro-bg-input: #07080b;
+  --kuro-border: #20222d;
+  --kuro-border-subtle: #2c2f3e;
+  --kuro-text-primary: #ffffff;
+  --kuro-text-secondary: #a6acbe;
+  --kuro-text-muted: #747a8f;
+  --kuro-accent: #8b5cf6;
+  --kuro-accent-secondary: #a78bfa;
+  --kuro-accent-subtle: rgba(139, 92, 246, 0.2);
+  --kuro-info: #38bdf8;
+  --kuro-success: #10b981;
+  --kuro-warning: #f59e0b;
+  --kuro-danger: #f43f5e;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--kuro-bg-base);
+  color: var(--kuro-text-primary);
+}
+
+.font-mono-kuro {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars matching Kuro dark aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--kuro-border-subtle);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kuro-text-muted);
+}
